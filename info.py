@@ -1,0 +1,16 @@
+name = input("Enter your name: ")
+username = input("Enter your GitHub username: ")
+bio = input("Enter your bio: ")
+location = input("Enter your location: ")
+skills = input("Enter your technical skills: ")
+college = input("Enter your college name: ")
+
+print("\n========== GITHUB PROFILE ==========")
+
+print("Name       :", name)
+print("Username   :", username)
+print("Bio        :", bio)
+print("Location   :", location)
+print("Skills     :", skills)
+print("College    :", college)
+print("GitHub URL : https://github.com/" + username)
